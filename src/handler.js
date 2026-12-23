@@ -112,7 +112,6 @@ const addBookHandler = (request, h) => {
         return {
           status: 'success',
           data: {
-            bookId,
             book,
           },
         };

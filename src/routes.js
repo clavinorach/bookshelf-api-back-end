@@ -21,17 +21,17 @@ const {
     },
     {
       method: 'GET',
-      path: '/notes/{id}',
+      path: '/books/{id}',
       handler: getBookByIdHandler,
     },
     {
       method: 'PUT',
-      path: '/notes/{id}',
+      path: '/books/{id}',
       handler: editBookByIdHandler,
     },
     {
       method: 'DELETE',
-      path: '/notes/{id}',
+      path: '/books/{id}',
       handler: deleteBookByIdHandler,
     },
   ];
